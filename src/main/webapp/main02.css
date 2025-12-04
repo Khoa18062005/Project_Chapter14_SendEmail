@@ -1,0 +1,132 @@
+/* 1. Cài đặt cơ bản và Reset */
+* {
+    box-sizing: border-box;
+}
+
+/* Tạo nền trang màu hồng gradient tươi sáng */
+html {
+    height: 100%;
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. Biến thẻ Body thành một chiếc Card trung tâm */
+body {
+    max-width: 500px;
+    margin: 60px auto; /* Căn giữa màn hình */
+    padding: 40px;
+    background-color: rgba(255, 255, 255, 0.95); /* Màu trắng hơi trong suốt */
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(255, 105, 180, 0.3); /* Đổ bóng màu hồng */
+    color: #444;
+}
+
+/* 3. Typography (Tiêu đề và chữ) */
+h1 {
+    color: #ff69b4; /* Màu hồng đậm (HotPink) */
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+p {
+    text-align: center;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+/* Style cho dòng thông báo lỗi/thành công ${message} */
+p i {
+    color: #ff4757;
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* 4. Form Layout */
+form {
+    margin-top: 20px;
+}
+
+/* Căn chỉnh Label */
+label {
+    display: inline-block;
+    width: 100px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+/* Xử lý class pad_top trong HTML của bạn */
+.pad_top {
+    margin-top: 15px;
+    display: inline-block;
+}
+
+/* 5. Input styling (Ô nhập liệu) */
+input[type="text"],
+input[type="email"] {
+    width: calc(100% - 110px); /* Tự động tính toán chiều rộng còn lại */
+    padding: 10px 15px;
+    border: 2px solid #ffe4e1; /* Viền hồng nhạt */
+    border-radius: 10px;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
+    color: #333;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus {
+    border-color: #ff69b4;
+    box-shadow: 0 0 8px rgba(255, 105, 180, 0.2);
+}
+
+/* 6. Button styling (Nút bấm) */
+input[type="submit"] {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    background: linear-gradient(45deg, #ff69b4, #ff8da1);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px; /* Nút hình viên thuốc */
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Bỏ qua class margin_left cũ để căn giữa nút cho đẹp hơn */
+.margin_left {
+    margin-left: 0 !important;
+}
+
+input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 105, 180, 0.6);
+    background: linear-gradient(45deg, #ff1493, #ff69b4);
+}
+
+input[type="submit"]:active {
+    transform: translateY(1px);
+}
+
+/* 7. Style riêng cho trang cảm ơn (Thanks Page) */
+/* Label ở trang thanks không cần margin-top */
+body > label {
+    width: 120px; /* Rộng hơn chút để thẳng hàng */
+    color: #888;
+}
+
+/* Span hiển thị thông tin người dùng */
+span {
+    font-weight: bold;
+    color: #333;
+    font-size: 16px;
+}

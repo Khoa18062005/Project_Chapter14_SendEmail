@@ -1,0 +1,83 @@
+/* =========================================
+   CSS CHO TRANG THANKS (XÁC NHẬN)
+   ========================================= */
+
+/* 1. Kế thừa lại font và màu nền từ trang trước */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* 2. Tiêu đề đồng bộ */
+h1 {
+    color: #2c3e50;
+    font-size: 24px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #3498db;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* 3. Style cho đoạn văn bản hướng dẫn */
+p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+/* 4. Căn chỉnh Label (Giống hệt trang Form) */
+/* Việc giữ nguyên độ rộng 120px giúp mắt người dùng không bị "nhảy" khi chuyển trang */
+label {
+    display: inline-block;
+    width: 120px;       /* Độ rộng cố định */
+    text-align: right;  /* Căn phải */
+    margin-right: 15px; /* Khoảng cách với dữ liệu */
+    font-weight: 600;   /* In đậm tiêu đề */
+    color: #7f8c8d;     /* Màu xám nhạt hơn một chút */
+    vertical-align: top;
+}
+
+/* 5. Style cho dữ liệu hiển thị (Span) */
+/* Tạo khoảng cách dưới (margin-bottom) để thay thế nhiệm vụ của thẻ <br> */
+span {
+    display: inline-block;
+    color: #2c3e50;     /* Màu chữ đậm cho dữ liệu chính */
+    font-weight: 500;
+    font-size: 16px;
+    margin-bottom: 10px; /* Tạo khoảng cách giữa các dòng */
+}
+
+/* 6. Xử lý Form chứa nút Return */
+form {
+    margin-top: 20px;
+    /* Không dùng khung trắng (card) như trang trước vì ở đây form chỉ chứa mỗi nút */
+    background: transparent;
+    padding: 0;
+    box-shadow: none;
+    border: none;
+}
+
+/* 7. Style cho nút Return */
+input[type="submit"] {
+    background-color: #3498db;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+
+    /* KỸ THUẬT CĂN CHỈNH: */
+    /* Đẩy nút sang phải 139px (120px label + 15px gap + 4px margin mặc định)
+       để nó thẳng hàng với các dòng dữ liệu (Email, Name...) bên trên */
+    margin-left: 139px;
+}
+
+input[type="submit"]:hover {
+    background-color: #2980b9;
+}
